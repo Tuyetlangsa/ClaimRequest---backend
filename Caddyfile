@@ -1,0 +1,11 @@
+{
+    email longheo242@gmail.com
+}
+
+tuyetlangsa.me {
+    reverse_proxy claimrequest.apis:8080
+}
+
+tuyetlangsa.me/seq {
+    reverse_proxy seq:80
+}
